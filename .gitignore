@@ -260,3 +260,7 @@ FodyWeavers.xsd
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+#docker
+for_debug/*
+docker_data/*
