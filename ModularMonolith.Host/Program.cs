@@ -4,12 +4,13 @@ using Modules.Common.Infrastructure.Database;
 
 var builder = WebApplication.CreateBuilder(args);
 
+//seed
 builder.Services.AddWebHostDependencies();
-
+//log
 builder.AddCoreHostLogging();
-
+//swagger & middlware handler errors
 builder.Services.AddCoreWebApiInfrastructure();
-
+//telemetry & jwt
 builder.Services.AddCoreInfrastructure(builder.Configuration,
 [
     ShipmentsModuleRegistration.ActivityModuleName,

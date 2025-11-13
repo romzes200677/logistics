@@ -13,6 +13,7 @@
 
     <ItemGroup>
       <ProjectReference Include="..\Modules.Common.Domain\Modules.Common.Domain.csproj" />
+      <ProjectReference Include="..\..\Shared.Contracts\Shared.Contracts.csproj" />
     </ItemGroup>
 
 </Project>

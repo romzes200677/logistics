@@ -16,6 +16,7 @@
         <ProjectReference Include="..\Modules.Stocks.Domain\Modules.Stocks.Domain.csproj" />
         <ProjectReference Include="..\Modules.Stocks.Infrastructure\Modules.Stocks.Infrastructure.csproj" />
         <ProjectReference Include="..\Modules.Stocks.PublicApi\Modules.Stocks.PublicApi.csproj" />
+        <ProjectReference Include="..\..\Shared.Contracts\Shared.Contracts.csproj" />
     </ItemGroup>
 
     <ItemGroup>
